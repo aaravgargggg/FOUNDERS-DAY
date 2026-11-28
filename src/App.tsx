@@ -221,11 +221,11 @@ export default function App() {
               </label>
 
               <label className="field full-width">
-                <span>Which event did you visit? *</span>
+                <span>Which activity/club did you visit? *</span>
                 <div className="select-wrap">
                   <select name="event" defaultValue="" required>
                     <option value="" disabled>
-                      {loadingEvents ? 'Loading events...' : 'Select an event'}
+                      {loadingEvents ? 'Loading activities and clubs...' : 'Select an activity or club'}
                     </option>
                     {events.map((evtName, idx) => (
                       <option key={`${evtName}-${idx}`} value={evtName}>
@@ -273,7 +273,8 @@ export default function App() {
               <textarea
                 name="feedback"
                 rows={5}
-                placeholder="Please share your thoughts, suggestions, or a moment you especially enjoyed..."
+                placeholder="Please share your thoughts, suggestions, or a moment you especially enjoyed.
+Any suggestions to make the exhibition better next year."
                 required
               />
             </label>
