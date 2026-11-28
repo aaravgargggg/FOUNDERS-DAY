@@ -170,7 +170,7 @@ export default function App() {
             <div className="checkmark">✓</div>
             <p>RESPONSE SUBMITTED</p>
             <h2>Thank you for your feedback.</h2>
-            <span>We truly appreciate you taking the time to share your experience with us.</span>
+            <span>We truly appreciate you taking the time to share your experience with us.  </span>
             <button type="button" onClick={handleReset}>Submit another response</button>
           </div>
         ) : (
